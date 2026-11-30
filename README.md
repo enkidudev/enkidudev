@@ -57,8 +57,16 @@ An authorized phishing-simulation and awareness platform built for a hackathon. 
 
 I've built and attacked custom Windows domain environments, working through enumeration, credential exposure, Kerberoasting, LLMNR poisoning, NTLM relay, lateral movement, and domain-level attack paths.
 
-- **Earlier AD lab:** A domain controller (RA01) and two domain workstations (Horus01 and Osiris01), with deliberately configured multi-stage paths.
-- **Project Outer Heaven:** An ongoing, hardened Windows Server 2025 Active Directory homelab designed for more realistic, multi-stage red-team practice and targeted defender telemetry.
+### Project Outer Heaven — current Active Directory homelab
+
+My current red-team lab is built around **Outer Heaven**, a Windows Server 2025 Active Directory environment designed for realistic, multi-stage attack paths and focused defender telemetry.
+
+- **Domain:** `corp.outerheaven.test`
+- **Domain controller:** `OH-DC01` (`10.77.10.10`) — Active Directory Domain Services, DNS, organizational units, role-based groups, and delegated permissions.
+- **Hardening:** SMB signing, enforced LDAP channel binding, a 14-character minimum password policy with account lockout, and logon, process creation, and PowerShell auditing.
+- **Next build stage:** Configure and domain-join the Windows 11 workstation `OH-WS01` (planned IP `10.77.10.101`), then develop chained attack paths across the environment.
+
+The aim is to practice **enumeration-first red teaming** against a believable domain, while retaining enough telemetry to understand what the defender would see.
 
 ### Hands-on practice
 
