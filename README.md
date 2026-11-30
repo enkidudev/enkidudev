@@ -4,7 +4,7 @@
 
 **Offensive security · Penetration testing · Security research**
 
-**HTB CPTS Certified · TCM PJPT Certified · Top 2% on TryHackMe**
+**HTB CPTS Certified · TCM PJPT Certified**
 
 I'm pursuing a **BCA in Cyber Security at Lovely Professional University** (graduating in 2028). Most of my time goes into breaking things, building labs, researching vulnerabilities, and writing tools that make security work a little less tedious.
 
@@ -79,7 +79,6 @@ Selected HTB machines: `Trick` · `Jeeves` · `Fluffy` · `Administrator` · `PO
 ## CTFs, hackathons & challenge development
 
 - **10 CTF victories**, including **5 national victories**.
-- **Top 2% on TryHackMe**.
 - **1st place overall** in a cybersecurity hackathon for **PhishGuard**.
 - Competition wins include **ROOTBREACH**, **CYBERWAR**, **CYBERTHON**, and **Digital CyberHunt**.
 
